@@ -5,7 +5,8 @@ analyzing CUPID sensitivity to solar axions interacting through resonant absorpt
 ## Notebooks
 
 | `Validation.ipynb` | Validates counting rate calculation by redoing computation steps with the reference paper values   |
-| `Estimated_Sensitivity.ipynb` | Recomputes counting rate using newer constants and plots detection sensitivity using analysis steps from CUORE slideshow |
+| `New_Counting_Rate.ipynb` | Recomputes counting rate using newer constants|
+| `Estimated_Sensitivity.ipynb` | Computes and plots detection sensitivity using analysis steps from CUORE slideshow |
 
 ## Data
 
